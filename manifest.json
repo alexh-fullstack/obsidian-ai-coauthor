@@ -1,0 +1,11 @@
+{
+  "id": "ai-coauthor",
+  "name": "AI Co-Author",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Gemini-powered writing assistant: insert continuations and edit selections with context-aware style matching.",
+  "author": "Alex",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
